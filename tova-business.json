@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "source": "tova-explore",
+  "generatedAt": "2026-12-06T23:46:46.647Z",
+  "slug": "cafevalentino",
+  "name": "Café Valentino",
+  "city": "Christchurch",
+  "industry": {
+    "label": "Cafes",
+    "niche": "cafes",
+    "group": "Food & hospitality"
+  },
+  "contact": {
+    "phone": "+6433771886",
+    "email": "mail@cafevalentino.co.nz",
+    "address": "168 St Asaph St, Christchurch"
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/191564620863031"
+  },
+  "about": {
+    "overview": "Café Valentino is a vibrant Italian restaurant and Christchurch dining institution, serving a scrumptious take on Italian food.",
+    "tagline": "Home - Café Valentino - 168 St Asaph Street, Christchurch",
+    "services": [
+      "Buon Appetito!",
+      "Our story",
+      "Cure your cravings",
+      "Find us",
+      "Location"
+    ]
+  },
+  "before": {
+    "url": "http://www.cafevalentino.co.nz/",
+    "domain": "cafevalentino.co.nz",
+    "finalUrl": "http://www.cafevalentino.co.nz/",
+    "title": "Home - Café Valentino - 168 St Asaph Street, Christchurch",
+    "pages": 8,
+    "score": 36,
+    "assessedAt": "2026-12-06T11:30:18.779Z",
+    "issues": [
+      {
+        "id": "no-https",
+        "title": "Not served over HTTPS",
+        "evidence": "Final URL is http://www.cafevalentino.co.nz/. Browsers label this site \"Not secure\"."
+      },
+      {
+        "id": "no-contact-path",
+        "title": "No easy way to get in touch",
+        "evidence": "No tap-to-call link and no enquiry form on the homepage."
+      }
+    ],
+    "screenshot": "screenshots/before-desktop.jpg"
+  },
+  "ours": {
+    "pagesUrl": "https://tova-studio.github.io/cafe-valentino/",
+    "repoUrl": "https://github.com/tova-studio/cafe-valentino",
+    "generator": "claude",
+    "accent": "#f78da7",
+    "screenshot": "screenshots/after-desktop.jpg",
+    "publishedAt": "2026-12-06T23:46:46.647Z"
+  }
+}
